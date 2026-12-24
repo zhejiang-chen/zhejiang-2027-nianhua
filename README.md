@@ -25,13 +25,13 @@
 
 ```
 index.html                     在线报价页（单文件，含搜索、询价清单、导出 CSV）
-print.html                     A4 打印版式（21 页，用于导出 PDF 报价册）
+print.html                     A4 打印版式（25 页，用于导出 PDF 报价册）
 data/quote-2027.json           全量结构化报价数据（2027 价 + 2026 基准价）
 data/quote-2027.js             同上，供网页直接加载
 data/quote-2027.csv            Excel 可直接打开的报价表（UTF-8 BOM）
 assets/logo.png                哲匠园林 Logo（透明底）
 assets/items/*.jpg             166 张产品实拍图
-files/哲匠园林-2027年宵花报价.pdf   可下载 PDF 报价册（A4，21 页）
+files/哲匠园林-2027年宵花报价.pdf   可下载 PDF 报价册（A4，25 页）
 archive/哲匠园林-2026年宵花.pdf     2026 年原版年宵花册（存档对照）
 ```
 
