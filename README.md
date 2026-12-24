@@ -8,7 +8,8 @@
 
 - 在线浏览 / 搜索 / 勾选询价：<https://zhejiang-chen.github.io/zhejiang-2027-nianhua/>
 - 下载 PDF 报价册：[files/哲匠园林-2027年宵花报价.pdf](files/哲匠园林-2027年宵花报价.pdf)
-- 下载 CSV 报价表：[data/quote-2027.csv](data/quote-2027.csv)
+
+> 在线页对客户只保留「2027 年宵花报价册（PDF）」一个下载选项，版面与打印版画册统一（实景封面、品类总览、PDF 下载区居中）。CSV / JSON 数据文件仍保留在仓库 `data/` 目录内，供内部调价、对账或二次使用，不在页面上下载。
 
 ## 品类与价格区间
 
