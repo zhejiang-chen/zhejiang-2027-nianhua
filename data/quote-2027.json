@@ -17,24 +17,13 @@
       "no": "01",
       "name": "福桶系列",
       "blurb": "大型福桶组合，独具气派，以红色为主色调凸显新年氛围，以红掌寓意大展宏图。",
-      "count": 5,
+      "count": 4,
       "priceMin": 98,
       "priceMax": 558,
       "series": [
         {
           "name": "福桶系列",
           "items": [
-            {
-              "id": "04-01",
-              "cat": "福桶系列",
-              "series": "福桶系列",
-              "name": "福桶系列",
-              "spec": "50cm",
-              "price": 285,
-              "basePrice": 285,
-              "note": "",
-              "img": "assets/items/p04_i01.jpg"
-            },
             {
               "id": "04-02",
               "cat": "福桶系列",
@@ -1704,8 +1693,8 @@
       "no": "05",
       "name": "迎春桃花",
       "blurb": "桃花寓意大展宏图、花开富贵，搭配一品红、黄菊、红包挂件与围栏，可成套成景。",
-      "count": 11,
-      "priceMin": 688,
+      "count": 8,
+      "priceMin": 988,
       "priceMax": 4580,
       "series": [
         {
@@ -1754,39 +1743,6 @@
               "basePrice": 2580,
               "note": "配12盆黄菊、挂件、25个红包、围栏",
               "img": "assets/items/p22_i04.jpg"
-            },
-            {
-              "id": "22-05",
-              "cat": "迎春桃花",
-              "series": "桃花组合",
-              "name": "桃花组合",
-              "spec": "180cm",
-              "price": 688,
-              "basePrice": 688,
-              "note": "",
-              "img": "assets/items/p22_i05.jpg"
-            },
-            {
-              "id": "22-06",
-              "cat": "迎春桃花",
-              "series": "桃花组合",
-              "name": "桃花组合",
-              "spec": "200cm",
-              "price": 980,
-              "basePrice": 980,
-              "note": "",
-              "img": "assets/items/p22_i05.jpg"
-            },
-            {
-              "id": "22-07",
-              "cat": "迎春桃花",
-              "series": "桃花组合",
-              "name": "桃花组合",
-              "spec": "300cm",
-              "price": 1980,
-              "basePrice": 1980,
-              "note": "",
-              "img": "assets/items/p22_i05.jpg"
             },
             {
               "id": "22-08",
@@ -1841,7 +1797,7 @@
       "no": "06",
       "name": "大堂迎春组合景观",
       "blurb": "迎春景观围绕恭贺新春的主题，多以桃花树为主景，搭配蝴蝶兰、年桔等植物，可接受定制。",
-      "count": 14,
+      "count": 13,
       "priceMin": 1380,
       "priceMax": 8800,
       "series": [
@@ -1869,17 +1825,6 @@
               "basePrice": 6880,
               "note": "",
               "img": "assets/items/p23_i02.jpg"
-            },
-            {
-              "id": "23-03",
-              "cat": "大堂迎春组合景观",
-              "series": "迎春景观",
-              "name": "迎春组合景观",
-              "spec": "250*200*250cm",
-              "price": 5680,
-              "basePrice": 5680,
-              "note": "",
-              "img": "assets/items/p23_i03.jpg"
             },
             {
               "id": "23-04",
@@ -2008,7 +1953,7 @@
     }
   ],
   "stats": {
-    "items": 168,
+    "items": 163,
     "categories": 6,
     "series": 16,
     "priceMin": 15,

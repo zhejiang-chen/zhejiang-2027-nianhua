@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>2027 年宵花报价 · 哲匠园林</title>
-<meta name="description" content="哲匠园林 2027 年宵花（年桔年花）报价在线选品册：福桶、蝴蝶兰、大花蕙兰、冬青、盆景、四季桔、金桔、朱砂桔、桃花、大堂迎春组合景观等 168 款，含规格与价格。">
+<meta name="description" content="哲匠园林 2027 年宵花（年桔年花）报价在线选品册：福桶、蝴蝶兰、大花蕙兰、冬青、盆景、四季桔、金桔、朱砂桔、桃花、大堂迎春组合景观等 163 款，含规格与价格。">
 <style>
 :root{
   --red:#B0141C; --red-deep:#7C0810; --red-ink:#5C0409; --red-bright:#C9222B;
@@ -213,7 +213,7 @@ footer .fine{font-size:11.5px;color:#9B856F;margin-top:12px}
     <h1>2027 年宵花报价</h1>
     <p class="sub">年桔 · 年花 · 迎春组合</p>
     <div class="tags">
-      <span class="tag"><b>168</b> 款在册选品</span>
+      <span class="tag"><b>163</b> 款在册选品</span>
       <span class="tag"><b>6</b> 大品类 · <b>19</b> 个系列</span>
       <span class="tag">单株 / 组合 / 大堂景观</span>
       <span class="tag">广州市 · 珠三角</span>
@@ -231,10 +231,10 @@ footer .fine{font-size:11.5px;color:#9B856F;margin-top:12px}
 
 <section class="dl wrap" id="download">
   <h3>获取完整报价资料</h3>
-  <p>全部 168 款选品的规格与价格，可直接下载存档、转发客户或二次编辑。</p>
+  <p>全部 163 款选品的规格与价格，可直接下载存档、转发客户或二次编辑。</p>
   <div class="row">
     <a class="file" href="files/哲匠园林-2027年宵花报价.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span><span><b>2027 年宵花报价册（PDF）</b><span>图文版 · 适合直接发送客户</span></span></a>
-    <a class="file" href="data/quote-2027.csv" download><span class="ic">CSV</span><span><b>2027 年宵花报价总表（CSV）</b><span>168 行 · 可用 Excel / WPS 打开</span></span></a>
+    <a class="file" href="data/quote-2027.csv" download><span class="ic">CSV</span><span><b>2027 年宵花报价总表（CSV）</b><span>163 行 · 可用 Excel / WPS 打开</span></span></a>
     <a class="file" href="data/quote-2027.json" target="_blank" rel="noopener"><span class="ic">JSON</span><span><b>报价结构化数据（JSON）</b><span>供二次开发、小程序或系统对接</span></span></a>
   </div>
 </section>
@@ -320,7 +320,7 @@ footer .fine{font-size:11.5px;color:#9B856F;margin-top:12px}
           + '<div class="thumb" data-zoom="'+it.id+'"><img loading="lazy" src="'+it.img+'" alt="'+it.name+' '+it.spec+'"><span class="badge-series">'+s.name+'</span>'
           + '<button class="pick" data-pick="'+it.id+'" aria-label="加入询价">＋</button></div>'
           + '<div class="info"><h4>'+it.name+'</h4><div class="meta"><span class="spec">'+it.spec+'</span></div>'
-          + '<div class="price"><small>¥</small>'+it.price.toLocaleString('zh-CN')+'</div>'
+          + (it.price != null ? '<div class="price"><small>¥</small>'+it.price.toLocaleString('zh-CN')+'</div>' : '')
           + (it.note ? '<p class="note">含：'+it.note+'</p>' : '')
           + '</div></article>';
       });
@@ -337,7 +337,7 @@ footer .fine{font-size:11.5px;color:#9B856F;margin-top:12px}
   try { picks = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ picks = {}; }
   var save = function(){ try { localStorage.setItem(KEY, JSON.stringify(picks)); } catch(e){} };
   var count = function(){ return Object.keys(picks).length; };
-  var total = function(){ var t=0; Object.keys(picks).forEach(function(id){ t += byId[id].price * picks[id]; }); return t; };
+  var total = function(){ var t=0; Object.keys(picks).forEach(function(id){ t += (byId[id].price || 0) * picks[id]; }); return t; };
 
   function sync(){
     var n = count();
@@ -372,7 +372,7 @@ footer .fine{font-size:11.5px;color:#9B856F;margin-top:12px}
     $('#lbImg').src = it.img; $('#lbImg').alt = it.name;
     $('#lbName').textContent = it.name;
     $('#lbSpec').textContent = it.cat + ' · ' + it.series + ' · 规格 ' + it.spec;
-    $('#lbPrice').textContent = '¥' + it.price.toLocaleString('zh-CN');
+    $('#lbPrice').textContent = it.price != null ? '¥' + it.price.toLocaleString('zh-CN') : '价格另询';
     $('#lbNote').textContent = it.note ? ('含：' + it.note) : '图片为实物参考图，花材与配饰以当季实际到货为准。';
     var b = $('#lbAdd'); b.classList.toggle('on', !!picks[id]); b.textContent = picks[id] ? '已在清单中 · 点击移除' : '加入询价清单';
     $('#lb').classList.add('show');
@@ -392,7 +392,7 @@ footer .fine{font-size:11.5px;color:#9B856F;margin-top:12px}
     if (!ids.length){ box.innerHTML = '<div style="padding:46px 10px;text-align:center;color:var(--muted);font-size:13px;line-height:1.9">清单还是空的。<br>点击选品卡片右下角的「＋」即可加入。</div>'; $('#total').textContent = '¥0'; return; }
     box.innerHTML = ids.map(function(id){
       var it = byId[id];
-      return '<div class="li"><img src="'+it.img+'" alt=""><div class="t"><b>'+it.name+'</b><span>'+it.spec+' · '+it.series+'</span><em>¥'+it.price.toLocaleString('zh-CN')+'</em></div>'
+      return '<div class="li"><img src="'+it.img+'" alt=""><div class="t"><b>'+it.name+'</b><span>'+it.spec+' · '+it.series+'</span><em>'+(it.price!=null ? '¥'+it.price.toLocaleString('zh-CN') : '价格另询')+'</em></div>'
         + '<div class="qty"><button data-dec="'+id+'">−</button><span>'+picks[id]+'</span><button data-inc="'+id+'">＋</button></div>'
         + '<button class="rm" data-rm="'+id+'">移除</button></div>';
     }).join('');
@@ -410,7 +410,7 @@ footer .fine{font-size:11.5px;color:#9B856F;margin-top:12px}
   function listText(){
     var ids = Object.keys(picks); if(!ids.length) return '';
     var lines = ['【哲匠园林 · 2027 年宵花询价清单】'];
-    ids.forEach(function(id,i){ var it=byId[id]; lines.push((i+1)+'. '+it.name+'｜'+it.spec+'｜¥'+it.price+' × '+picks[id]+(it.note? '（含：'+it.note+'）':'')); });
+    ids.forEach(function(id,i){ var it=byId[id]; lines.push((i+1)+'. '+it.name+'｜'+it.spec+'｜'+(it.price!=null? '¥'+it.price : '价格另询')+' × '+picks[id]+(it.note? '（含：'+it.note+'）':'')); });
     lines.push('预估合计：¥'+total()+'（未含配送，最终以实际确认为准）');
     lines.push('联系人：____________  电话：____________  配送地址：____________');
     return lines.join('\n');
@@ -425,7 +425,7 @@ footer .fine{font-size:11.5px;color:#9B856F;margin-top:12px}
   $('#exportCsv').onclick = function(){
     var ids = Object.keys(picks); if(!ids.length) return;
     var rows = [['编号','品名','系列','规格','单价(元)','数量','小计(元)','配置说明']];
-    ids.forEach(function(id){ var it=byId[id]; rows.push([it.id,it.name,it.series,it.spec,it.price,picks[id],it.price*picks[id],it.note]); });
+    ids.forEach(function(id){ var it=byId[id]; rows.push([it.id,it.name,it.series,it.spec,it.price==null?'':it.price,picks[id],it.price==null?'':it.price*picks[id],it.note]); });
     rows.push(['','','','','合计',count(),total(),'']);
     var csv = '\uFEFF' + rows.map(function(r){ return r.map(function(v){ v=String(v==null?'':v); return /[",\n]/.test(v) ? '"'+v.replace(/"/g,'""')+'"' : v; }).join(','); }).join('\r\n');
     var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'})); a.download = '哲匠园林2027年宵花岗询价清单.csv'; a.click(); setTimeout(function(){URL.revokeObjectURL(a.href)},3000);
